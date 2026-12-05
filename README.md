@@ -28,6 +28,8 @@ scripted proportional controller, with a still drone and under simulated hover d
 | `runs/push_paddle_ppo_s{0,1,2}` | Trained PPO policies, full state (best model, normalization stats, summary, validation curve, video) |
 | `runs/push_paddle_ppo_rel_s{0,1,2}` | Trained PPO policies, relative state |
 | `results/`, `figures/`, `videos/` | Result tables, report figures, example videos |
+| `videos/push_drift4cm_scripted_vs_ppo.mp4` | Scripted (left) vs PPO relative state (right), same 4 episodes at 4 cm hover drift (seeds 300000-300003; 300001 is Figure 8). Made by `tools/record_drift_videos.py` |
+| `videos/push_nodrift_scripted_vs_ppo.mp4` | Same comparison with a still drone (test seeds 100000-100003) |
 
 ## Setup
 
