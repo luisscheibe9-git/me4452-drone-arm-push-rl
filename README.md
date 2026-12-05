@@ -3,6 +3,9 @@
 ME 4452 (Machine Learning in Mechanical Engineering, Cal Poly) project code for Luis Scheibe, Eric Decasper and
 Anthony Angone. This repo contains the code and data for the report.
 
+> **Note:** this is a new repository. We copied only the files relevant to this report here from our working
+> repository, which also contains many unrelated experiments (other tasks, end effectors and algorithms).
+
 A MuJoCo simulation of a Voliro T drone carrying our 2-link arm (link lengths 14.3 cm and 24.5 cm) with a paddle.
 The task: push a 4 cm block to within 4 cm of a target in 6 s. We compare a PPO policy (Stable-Baselines3) with a
 scripted proportional controller, with a still drone and under simulated hover drift. We also compare a full
