@@ -1,0 +1,30 @@
+{
+ "reach/paddle": {
+  "success": 1.0,
+  "dist_cm": 2.7364459232432417
+ },
+ "reach/hook": {
+  "success": 0.97,
+  "dist_cm": 2.751338313068639
+ },
+ "reach/gripper": {
+  "success": 0.97,
+  "dist_cm": 2.7809005483087104
+ },
+ "push/paddle": {
+  "success": 1.0,
+  "dist_cm": 3.8709509375449946
+ },
+ "push/hook": {
+  "success": 0.91,
+  "dist_cm": 4.250841178561852
+ },
+ "push/gripper": {
+  "success": 1.0,
+  "dist_cm": 3.8542748039811836
+ },
+ "pick/gripper": {
+  "success": 1.0,
+  "dist_cm": 3.8456692429079258
+ }
+}

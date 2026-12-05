@@ -1,0 +1,29 @@
+{
+ "0 cm": {
+  "episodes": 30,
+  "successes": 30,
+  "reached_push_phase": 30,
+  "mean_push_aborts": 0.0,
+  "failed_by_final_phase": {}
+ },
+ "2 cm": {
+  "episodes": 30,
+  "successes": 29,
+  "reached_push_phase": 30,
+  "mean_push_aborts": 0.57,
+  "failed_by_final_phase": {
+   "pushing": 1
+  }
+ },
+ "4 cm": {
+  "episodes": 30,
+  "successes": 7,
+  "reached_push_phase": 28,
+  "mean_push_aborts": 1.43,
+  "failed_by_final_phase": {
+   "pushing": 5,
+   "aligning": 14,
+   "lowering": 4
+  }
+ }
+}

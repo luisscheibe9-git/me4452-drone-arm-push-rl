@@ -1,0 +1,45 @@
+{
+ "name": "push_paddle_ppo_rel_s2",
+ "task": "push",
+ "ee": "paddle",
+ "algo": "ppo",
+ "seed": 2,
+ "steps": 600000,
+ "max_steps": 6000000,
+ "n_envs": 8,
+ "train_minutes": 3.5,
+ "test_success_rate": 0.97,
+ "test_final_dist_cm": 3.5825584317943804,
+ "eval_timesteps": [
+  50000,
+  100000,
+  150000,
+  200000,
+  250000,
+  300000,
+  350000,
+  400000,
+  450000,
+  500000,
+  550000,
+  600000
+ ],
+ "eval_success": [
+  0.0,
+  0.05,
+  0.3,
+  0.7,
+  0.55,
+  0.45,
+  0.75,
+  0.8,
+  0.95,
+  1.0,
+  0.95,
+  1.0
+ ],
+ "env_kw": {
+  "push_reach_w": 0.5,
+  "obs_mode": "relative"
+ }
+}

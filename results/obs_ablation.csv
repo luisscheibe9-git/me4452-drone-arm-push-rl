@@ -1,0 +1,7 @@
+group,run,seed,steps_M,minutes,test_success,test_dist_cm,drift 0 cm,drift 1 cm,drift 2 cm,drift 4 cm,obs noise 5 mm,obs noise 1 cm
+full (34),push_paddle_ppo_s0,0,1.100,7.800,0.960,3.554,1.000,0.900,0.900,0.520,0.880,0.620
+full (34),push_paddle_ppo_s1,1,1.300,9.200,1.000,3.358,1.000,0.920,0.920,0.480,0.540,0.320
+full (34),push_paddle_ppo_s2,2,0.950,6.600,0.960,3.803,0.940,0.940,0.880,0.700,0.780,0.640
+relative (19),push_paddle_ppo_rel_s0,0,0.900,3.800,0.990,3.015,0.960,0.940,0.940,0.760,0.940,0.940
+relative (19),push_paddle_ppo_rel_s1,1,0.950,4.000,0.940,3.711,0.980,0.940,0.840,0.500,0.860,0.500
+relative (19),push_paddle_ppo_rel_s2,2,0.600,3.500,0.970,3.583,0.980,0.980,0.820,0.560,0.920,0.780

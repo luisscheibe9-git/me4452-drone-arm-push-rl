@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+runs/tb/
+runs/*/videos/
+runs/*/final_model.zip
+runs/*/checkpoints/
+*.log
+.env
+assets/
+models/
+cad_src/

@@ -1,0 +1,123 @@
+{
+ "extra_conditions": {
+  "scripted": {
+   "block 0.15 kg": 1.0,
+   "block 0.30 kg": 1.0,
+   "friction 0.3": 1.0,
+   "friction 1.2": 1.0
+  },
+  "push_paddle_ppo_s0": {
+   "block 0.15 kg": 0.98,
+   "block 0.30 kg": 0.86,
+   "friction 0.3": 1.0,
+   "friction 1.2": 0.96
+  },
+  "push_paddle_ppo_s1": {
+   "block 0.15 kg": 0.98,
+   "block 0.30 kg": 0.86,
+   "friction 0.3": 1.0,
+   "friction 1.2": 0.96
+  },
+  "push_paddle_ppo_s2": {
+   "block 0.15 kg": 0.96,
+   "block 0.30 kg": 0.96,
+   "friction 0.3": 0.94,
+   "friction 1.2": 0.98
+  },
+  "push_paddle_ppo_rel_s0": {
+   "block 0.15 kg": 0.96,
+   "block 0.30 kg": 0.94,
+   "friction 0.3": 0.96,
+   "friction 1.2": 0.98
+  },
+  "push_paddle_ppo_rel_s1": {
+   "block 0.15 kg": 0.96,
+   "block 0.30 kg": 0.9,
+   "friction 0.3": 0.98,
+   "friction 1.2": 0.84
+  },
+  "push_paddle_ppo_rel_s2": {
+   "block 0.15 kg": 0.88,
+   "block 0.30 kg": 0.72,
+   "friction 0.3": 0.98,
+   "friction 1.2": 0.88
+  }
+ },
+ "failures_4cm": {
+  "scripted": {
+   "success": 12,
+   "failures": 38,
+   "never_reached_block": 24,
+   "reached_block_missed": 14,
+   "mean_final_dist_cm_failed": 17.112470355795224
+  },
+  "push_paddle_ppo_s0": {
+   "success": 26,
+   "failures": 24,
+   "never_reached_block": 5,
+   "reached_block_missed": 19,
+   "mean_final_dist_cm_failed": 24.86070560585959
+  },
+  "push_paddle_ppo_s1": {
+   "success": 24,
+   "failures": 26,
+   "never_reached_block": 6,
+   "reached_block_missed": 20,
+   "mean_final_dist_cm_failed": 22.101196360831672
+  },
+  "push_paddle_ppo_s2": {
+   "success": 35,
+   "failures": 15,
+   "never_reached_block": 2,
+   "reached_block_missed": 13,
+   "mean_final_dist_cm_failed": 22.210246373408566
+  },
+  "push_paddle_ppo_rel_s0": {
+   "success": 38,
+   "failures": 12,
+   "never_reached_block": 2,
+   "reached_block_missed": 10,
+   "mean_final_dist_cm_failed": 18.89571306618578
+  },
+  "push_paddle_ppo_rel_s1": {
+   "success": 25,
+   "failures": 25,
+   "never_reached_block": 10,
+   "reached_block_missed": 15,
+   "mean_final_dist_cm_failed": 21.819392444479742
+  },
+  "push_paddle_ppo_rel_s2": {
+   "success": 28,
+   "failures": 22,
+   "never_reached_block": 12,
+   "reached_block_missed": 10,
+   "mean_final_dist_cm_failed": 21.404270629166504
+  }
+ },
+ "strip_seed": 300001,
+ "drift": {
+  "scripted": [
+   1.0,
+   1.0,
+   0.96,
+   0.24
+  ],
+  "PPO full state (34)": [
+   0.98,
+   0.92,
+   0.9,
+   0.567
+  ],
+  "PPO relative state (19)": [
+   0.973,
+   0.953,
+   0.867,
+   0.607
+  ]
+ },
+ "start_dist_cm": {
+  "mean": 18.622708457362155,
+  "min": 12.006945553548535,
+  "max": 24.964634754276496
+ }
+}

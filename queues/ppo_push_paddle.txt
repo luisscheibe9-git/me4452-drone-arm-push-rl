@@ -1,0 +1,3 @@
+--task push --ee paddle --algo ppo --steps 6000000 --seed 0 --threads 2 --eval-freq 50000
+--task push --ee paddle --algo ppo --steps 6000000 --seed 1 --threads 2 --eval-freq 50000
+--task push --ee paddle --algo ppo --steps 6000000 --seed 2 --threads 2 --eval-freq 50000
