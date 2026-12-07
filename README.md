@@ -1,4 +1,4 @@
-﻿# Learning Aerial Manipulation: block pushing with a drone-mounted arm (ME 4452)
+# Learning Aerial Manipulation: block pushing with a drone-mounted arm (ME 4452)
 
 ME 4452 (Machine Learning in Mechanical Engineering, Cal Poly) project code for Luis Scheibe, Eric Decasper and
 Anthony Angone. This repo contains the code and data for the report.
