@@ -1,4 +1,4 @@
-# Learning Aerial Manipulation: block pushing with a drone-mounted arm (ME 4452)
+﻿# Learning Aerial Manipulation: block pushing with a drone-mounted arm (ME 4452)
 
 ME 4452 (Machine Learning in Mechanical Engineering, Cal Poly) project code for Luis Scheibe, Eric Decasper and
 Anthony Angone. This repo contains the code and data for the report.
@@ -12,6 +12,8 @@ scripted proportional controller, with a still drone and under simulated hover d
 34-entry state with a relative-only 19-entry state.
 
 ## Files
+
+**Start here:** `ME4452_Push_Paddle_RL.ipynb` walks through the main code (environment, scripted controller, PPO training, test and drift results) in one notebook, with its outputs saved. Rebuild it with `tools\build_notebook.py`.
 
 | Path | What it is |
 |---|---|
